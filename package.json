@@ -1,0 +1,1 @@
+{"description":"First Light at Ambermere — a dawn-to-dusk fishing game: four spots, nine species, bite-reading, tension fights, a catch log and a tackle shop","engines":{"node":">=22.18"},"license":"MIT","name":"first-light-at-ambermere","private":true,"scripts":{"hand-in":"node main.ts","serve":"node serve.ts"},"type":"module","version":"1.0.0"}
